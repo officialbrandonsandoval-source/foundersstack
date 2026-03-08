@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  body {
+    @apply text-gray-900 bg-white antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1 { @apply text-4xl font-bold leading-tight tracking-tight; }
+  h2 { @apply text-2xl font-semibold leading-snug mt-10 mb-4; }
+  h3 { @apply text-xl font-semibold mt-8 mb-3; }
+  p  { @apply text-gray-700 leading-relaxed mb-5; }
+  
+  a {
+    @apply text-blue-600 hover:text-blue-700 underline underline-offset-2;
+  }
+
+  table {
+    @apply w-full border-collapse text-sm my-8;
+  }
+
+  thead tr {
+    @apply bg-gray-100 text-left;
+  }
+
+  th {
+    @apply px-4 py-3 font-semibold text-gray-700 border-b border-gray-200;
+  }
+
+  td {
+    @apply px-4 py-3 border-b border-gray-100;
+  }
+
+  ul {
+    @apply list-disc pl-6 mb-6 space-y-2 text-gray-700;
+  }
+
+  ol {
+    @apply list-decimal pl-6 mb-6 space-y-2 text-gray-700;
+  }
+
+  blockquote {
+    @apply border-l-4 border-blue-500 pl-4 italic text-gray-600 my-6;
+  }
+}
+
+@layer components {
+  .prose-content {
+    @apply max-w-2xl mx-auto;
+  }
+
+  .cta-button {
+    @apply inline-block bg-blue-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors no-underline;
+  }
+
+  .disclosure {
+    @apply text-xs text-gray-500 italic border-t border-gray-100 pt-4 mt-8;
+  }
+}

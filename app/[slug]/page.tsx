@@ -3,6 +3,12 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import AffiliateCTA from "@/components/AffiliateCTA";
+
+const mdxComponents = {
+  AffiliateCTA,
+  AffiliateDisclosure,
+};
 
 type Props = {
   params: { slug: string };
@@ -71,7 +77,7 @@ export default function PostPage({ params }: Props) {
 
       {/* Content */}
       <div className="prose-content">
-        <MDXRemote source={post.content} />
+        <MDXRemote source={post.content} components={mdxComponents} />
       </div>
 
       {/* Disclosure */}
